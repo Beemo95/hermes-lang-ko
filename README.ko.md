@@ -101,6 +101,8 @@ hermes plugins validate .
 | Provider | 제공업체 |
 | Tool / toolset | 도구 / 도구 모음 |
 | Agent / subagent | 에이전트 / 하위 에이전트 |
+| Main agent / main model | 메인 에이전트 / 메인 모델 |
+| Fast / Ultrafast (model speed) | 빠르게 / 초고속 |
 | Skill / plugin | 스킬 / 플러그인 |
 | Context / memory | 컨텍스트 / 메모리 |
 | Gateway / backend / endpoint | 게이트웨이 / 백엔드 / 엔드포인트 |
