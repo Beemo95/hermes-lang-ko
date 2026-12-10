@@ -94,7 +94,8 @@ hermes plugins validate .
 | Default / default value | 기본 / 기본값 |
 | Default profile / default model | 기본 프로필 / 기본 모델 |
 | Profile | 프로필 |
-| Chat / conversation / chat session | 대화 |
+| Chat / voice chat | 채팅 / 음성 채팅 |
+| Conversation / chat session | 대화 / 대화 세션 |
 | Authentication session / browser session | 인증 세션 / 브라우저 세션 |
 | Connector | 커넥터 |
 | Provider | 제공업체 |
