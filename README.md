@@ -1,6 +1,6 @@
 # hermes-lang-ko
 
-> **Beemo95 fork — Hermes v1.0.0 phase 2 in progress (unreleased).** 5,977 of 6,102 base Desktop keys (98.0%) are covered: 3,763 migrated entries and 2,214 newly translated entries. The remaining 125 keys include intentional English fallbacks, unresolved strings and incompatible values. This batch adds composed notices for message retry, terms of service, scheduled job deletion, profile renaming and auxiliary model warnings, plus plugin update and billing messages. Chat and Conversation follow the Korean terminology glossary. Some conditional strings use equivalent shared wording, so zero-count display and punctuation around optional details may differ from English. Some original number formatting and case conversion may not carry over. The official validator, actual Desktop runtime and separate redesign overlay catalog have not yet been validated. Installation examples and coverage below describe upstream 0.2.4; use Option C with this branch's catalog. Targets Hermes v1.0.0 or later.
+> **Beemo95 fork — Hermes v1.0.0 base catalog translation finalized (unreleased, runtime not validated).** 5,995 of 6,102 base keys (98.2%) are covered: 3,763 migrated entries and 2,232 newly translated entries. The 107 remaining keys comprise 73 unchanged values, 7 array/object-returning entries and 27 entries requiring conditional logic. See [intentional fallbacks](TRANSLATION_FALLBACKS.md). Classic and redesign share the same language-pack layer; different wording cannot be supplied independently. Static checks and simulated interpolation were performed, but the official validator, actual app runtime and installation have not been tested. Use Option C to try this branch. Targets Hermes v1.0.0 or later.
 
 **Korean language pack for Hermes Desktop.**
 
@@ -14,9 +14,11 @@ It is a text-only language pack: two YAML files, a `plugin.yaml`, and an `__init
 
 ## Requirements
 
-- Hermes Agent 0.21.6 or later, for both the backend and the Desktop app. Language packs (`provides_locales`) arrived in hermes-agent #126296; older versions skip the pack.
+- Hermes Agent 1.0.0 or later for both the backend and Desktop app, as specified by this branch's `plugin.yaml`. The catalog is aligned with v1.0.0 base keys.
 
 ## Install
+
+This fork's working branch is not released. **Use Option C to try `hermes-v1.0.0`.** Options A/B retain the original upstream installation examples; they do not install this branch.
 
 ### Option A — Hermes Desktop
 
@@ -36,7 +38,13 @@ Plugins are per profile. Install the pack in the profile your Desktop backend ru
 
 ### Option C — personal overlay, no plugin
 
-Copy `locales/ko.desktop.yaml` to `<HERMES_HOME>/locales/ko.desktop.yaml`. A plugin pack takes precedence over the overlay when both exist.
+Download `locales/ko.desktop.yaml` from this branch, back up any existing file, copy it to the target profile's `<HERMES_HOME>/locales/ko.desktop.yaml`, set `display.language` to `ko`, and restart Desktop and the gateway. A plugin pack takes precedence over the overlay when both exist.
+
+```bash
+git clone --branch hermes-v1.0.0 --single-branch https://github.com/Beemo95/hermes-lang-ko.git
+```
+
+Confirm the target profile's actual `HERMES_HOME` before copying the catalog.
 
 ### Verify
 
@@ -51,13 +59,11 @@ hermes config get display.language   # ko
 | --- | --- | --- |
 | CLI, gateway replies, approval prompts | bundled `locales/ko.yaml` | maintained in hermes-agent |
 | TUI | bundled `locales/ko.tui.yaml` | maintained in hermes-agent |
-| Desktop | this pack, `locales/ko.desktop.yaml` | 5,282 of 5,384 keys on v0.22.5 and main `cb757fac59` (98.1%) |
+| Desktop | this pack, `locales/ko.desktop.yaml` | 5,995 of 6,102 keys on v1.0.0 (98.2%) |
 
-Checked against [v0.22.5](https://github.com/NousResearch/hermes-agent/releases/tag/v0.22.5) and [main `cb757fac59`](https://github.com/NousResearch/hermes-agent/commit/cb757fac59c92b49e9b8f2910e5cd7ab75efffdd) on 2026-10-23. Version 0.2.4 adds 349 translations for the catalog, subagent routing, usage and billing, chat commands and recovery messages, and updates four existing strings whose English source changed. The file contains 5,373 entries, including 91 legacy keys retained for older Hermes versions; newer versions ignore those keys.
+The original upstream 0.2.4 translations were migrated to v1.0.0, and new or changed strings were translated and reviewed. The [fallback inventory](TRANSLATION_FALLBACKS.md) records the 107 omitted keys and reasons. Function-valued entries can be overridden with positional strings; functions requiring different sentences or return types remain in English. Translated functions may differ in number formatting, case conversion, zero-count display and optional punctuation.
 
-The remaining 102 keys split in two. 69 need no translation: brand names, identifiers, example URLs and pure placeholders such as `{0} · {1}`. The other 33 require conditional wording, optional fragments, or array/object values that the text-only pack cannot express faithfully. Examples include on/off labels, optional reset times and rotating composer placeholders. Those keep their English wording until Desktop supports a richer override or ships Korean itself. Values identical to English are deliberately left out, so they follow the current English catalog. Desktop entries whose English value is a function are written as positional strings (`"{0}분 전"`), as the pack format requires.
-
-Coverage counts the main Desktop catalog, not every visible string. For example, `Add context` is still hardcoded in upstream `apps/desktop/src/app/chat/use-chat-bar-state.ts`, and plugin-specific interfaces use their own catalogs; this language pack cannot override those.
+Coverage counts base catalog keys, not every visible string. The same pack overrides both classic and redesigned shells, so the existing terminology is shared. Separate plugin catalogs, redesign-only keys absent from the base key list, and hardcoded strings are outside this scope.
 
 `locales/ko.yaml` is intentionally empty: the bundled core catalog already covers it, and the validator requires the file to exist.
 
