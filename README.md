@@ -1,6 +1,6 @@
 # hermes-lang-ko
 
-> **Beemo95 fork — Hermes v1.0.0 phase 1 (unreleased).** 3,763 of 6,102 base Desktop keys (61.7%) reuse existing Korean translations. Only exact English source literals and simple positional templates in `en.ts`, selected imported English locale modules, and the settings field-copy tables across v0.22.5, cb757fac59 and v1.0.0 are retained. Redesign overlay keys and changed or unresolved entries are deliberately excluded. No new translations have been authored. The installation examples and coverage below describe upstream 0.2.4; for this branch, use Option C with the catalog from this branch. The target requirement is Hermes v1.0.0 or later; runtime validation is pending.
+> **Beemo95 fork — Hermes v1.0.0 phase 2 in progress (unreleased).** 4,112 of 6,102 base Desktop keys (67.4%) are covered: 3,763 unchanged translations reused in phase 1 and 349 newly reviewed translations for connectors, common UI, composer, sidebar and artifacts. The remaining 1,990 keys include intentional English fallbacks, unresolved strings and incompatible values. Redesign overlay coverage is separate. New entries were checked against the v1.0.0 key list and English source, including positional placeholders; existing values were preserved. Desktop runtime validation is pending. The installation examples and coverage below describe upstream 0.2.4; for this branch, use Option C with this branch's catalog. The target requirement is Hermes v1.0.0 or later.
 
 **Korean language pack for Hermes Desktop.**
 
