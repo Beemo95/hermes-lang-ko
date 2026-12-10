@@ -85,6 +85,33 @@ hermes plugins validate .
 
 0.1.1 까지의 릴리스는 [@dalgme](https://github.com/dalgme) 와 기여자들이 [NousResearch/hermes-agent#40716](https://github.com/NousResearch/hermes-agent/pull/40716) 에서 제안한 Desktop 한국어로 만들었고, 그 출처 표기를 유지합니다. 0.2.0 부터는 그 문구를 하나도 쓰지 않습니다. 이 팩은 #40716 을 대신하지 않습니다. Desktop 에 한국어가 내장되면 빠진 문구만 남기거나 팩을 정리합니다. [NOTICE](./NOTICE) 참조.
 
+### 한국어 용어 기준 (v1.0.0)
+
+신규 번역 전에 기존 `locales/ko.desktop.yaml`의 동일 원문과 복합 용어를 대조한다. 같은 기능과 의미에는 동일한 표현을 사용하고, 실제 명령어·변수·프로필 ID 및 브랜드명은 원문 그대로 유지한다.
+
+| English | 한국어 |
+| --- | --- |
+| Default / default value | 기본 / 기본값 |
+| Default profile / default model | 기본 프로필 / 기본 모델 |
+| Profile | 프로필 |
+| Chat / conversation / chat session | 대화 |
+| Authentication session / browser session | 인증 세션 / 브라우저 세션 |
+| Connector | 커넥터 |
+| Provider | 제공업체 |
+| Tool / toolset | 도구 / 도구 모음 |
+| Agent / subagent | 에이전트 / 하위 에이전트 |
+| Skill / plugin | 스킬 / 플러그인 |
+| Context / memory | 컨텍스트 / 메모리 |
+| Gateway / backend / endpoint | 게이트웨이 / 백엔드 / 엔드포인트 |
+| Scheduled job / cron job | 예약 작업 |
+| Custom / preview | 사용자 지정 / 미리보기 |
+| Restart / startup setting | 재시작 / 자동 실행 |
+| Free tier | 무료 요금제 |
+| Reset to defaults | 기본값으로 초기화 |
+| AI, API, MCP, OAuth, SSH, CLI, GPU, 2FA | 원문 유지 |
+
+예외: 상태를 표시하는 Off는 '꺼짐', 동작·선택 항목은 '끄기'로 쓸 수 있다. 대화 세션과 인증 세션은 구분한다. `"default"`가 실제 프로필 ID일 때는 번역하지 않으며 `cron` 표현식, 명령어, 파일 경로 및 모델 이름도 보존한다. 동일 영문이라는 이유만으로 서로 다른 의미의 문구를 일괄 치환하지 않는다.
+
 ## 라이선스
 
 [MIT](./LICENSE)
