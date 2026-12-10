@@ -85,6 +85,10 @@ The Korean strings are an independent translation by Dante Labs, prepared with A
 
 Releases up to 0.1.1 were generated from the Korean Desktop locale in [NousResearch/hermes-agent#40716](https://github.com/NousResearch/hermes-agent/pull/40716) by [@dalgme](https://github.com/dalgme) and contributors, and keep that attribution. Since 0.2.0 the pack contains none of those strings. This pack does not replace #40716: once Korean ships inside Desktop, the pack will carry only what is still missing, or be retired. See [NOTICE](./NOTICE).
 
+### Korean terminology (v1.0.0)
+
+Before adding translations, compare identical source strings and compound terms with the existing `locales/ko.desktop.yaml`. Use consistent wording for the same concept, while preserving identifiers, commands, variables and brand names. The canonical glossary is in [README.ko.md](README.ko.md#한국어-용어-기준-v100). For example, default profile is 기본 프로필, connector is 커넥터, provider is 제공업체, toolset is 도구 모음, and chat is 대화. Keep the actual profile ID `"default"`, authentication sessions, command syntax and product names distinct. Do not replace different senses of a word mechanically (e.g. Off as a state versus an action).
+
 ## License
 
 [MIT](./LICENSE)
