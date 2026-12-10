@@ -3,7 +3,7 @@
 # Phase 2: unchanged strings plus reviewed connectors, common, composer, sidebar, artifact, skills, notification and settings translations; target Hermes Agent v1.0.0 (2e0157dd93).
 # Original audited English sources: v0.22.5 (bf0203a794a0) and main cb757fac59.
 # keys: 6102 Desktop keys from hermes-agent 2e0157dd93
-# translated: 5943
+# translated: 5955
 # Unresolved, changed, redesign-overlay and incompatible placeholder entries intentionally fall back to English.
 
 "agents.activeCount": "{0}개 활성"
@@ -213,6 +213,7 @@
 "assistant.mcpSetup.toolCount": "도구 {0}개"
 "assistant.themePicker.accent": "강조 색상"
 "assistant.themePicker.basic": "기본"
+"assistant.themePicker.basicDetail": "Hermes와 대화하기 위한 모드입니다."
 "assistant.themePicker.customColor": "사용자 지정 색상"
 "assistant.themePicker.elite": "엘리트"
 "assistant.themePicker.eliteDetail": "개발자용: 터미널, 파일, diff."
@@ -390,6 +391,7 @@
 "assistant.thread.restoreNext": "다음 체크포인트 복원"
 "assistant.thread.restorePrevious": "이전 체크포인트 복원"
 "assistant.thread.restoreTitle": "이 체크포인트로 복원할까요?"
+"assistant.thread.resumeWhenBackgroundDone": "백그라운드 작업 {0}개가 완료되면 재개됩니다."
 "assistant.thread.reviewChanges": "검토"
 "assistant.thread.scrollToBottom": "맨 아래로 이동"
 "assistant.thread.sendEdited": "편집한 메시지 보내기"
@@ -685,6 +687,7 @@
 "catalog.relevance": "관련도"
 "catalog.repository": "저장소"
 "catalog.requires": "필수 조건"
+"catalog.results": "결과 {0}개"
 "catalog.retry": "다시 시도"
 "catalog.screenshots": "스크린샷"
 "catalog.searchCategories": "카테고리 검색"
@@ -692,6 +695,7 @@
 "catalog.searchSkills": "스킬 검색"
 "catalog.seeAll": "모두 보기"
 "catalog.showAllCategories": "전체 {0}개 표시"
+"catalog.skillsFor": "{0} 관련 스킬입니다."
 "catalog.slideOf": "{1}개 중 {0}번째"
 "catalog.snapshotHint": "Hermes 카탈로그의 정보입니다. 둘러보는 동안 원본 저장소에 접속하지 않습니다."
 "catalog.sortBy": "정렬 기준"
@@ -707,6 +711,7 @@
 "catalog.tiers.verified.blurb": "연동 서비스의 운영사가 만들고 Nous가 검증했습니다."
 "catalog.tiers.verified.title": "검증된 플러그인"
 "catalog.tools": "도구"
+"catalog.toolsets.callCount": "호출 {0}회"
 "catalog.toolsets.essentials": "필수 도구"
 "catalog.toolsets.essentialsBlurb": "Hermes 작업 대부분에 사용되는 도구입니다."
 "catalog.toolsets.mostUsed": "자주 사용하는 도구 모음"
@@ -1830,6 +1835,9 @@
 "gatewayAutostart.unavailable.container": "Hermes가 컨테이너에서 실행 중인 경우에는 사용할 수 없습니다."
 "gatewayAutostart.unavailable.managed": "시스템 설정에서 관리하는 항목이므로 여기서는 Hermes가 변경할 수 없습니다."
 "gatewayAutostart.unavailable.unsupported": "이 컴퓨터는 로그인 시 Hermes의 백그라운드 실행을 지원하지 않습니다."
+"gatewayGroupOpen.lookupFailed": "게이트웨이에서 이 그룹을 찾지 못했습니다. 다시 시도하세요."
+"gatewayGroupOpen.missing": "이 그룹 채팅은 더 이상 존재하지 않습니다."
+"gatewayGroupOpen.opening": "그룹 채팅 여는 중…"
 "githubPrLink.branch": "브랜치"
 "githubPrLink.privateRepo": "비공개 저장소"
 "githubPrLink.stateClosed": "닫힘"
@@ -5198,6 +5206,7 @@
 "sidebar.terminal": "터미널"
 "sidebar.toolCallCount": "도구 호출 {0}회"
 "simplifiedAgents.agents": "에이전트"
+"simplifiedAgents.chatCount": "채팅 {0}개"
 "simplifiedAgents.chatCountAtLeast": "채팅 {0}개 이상"
 "simplifiedAgents.chats": "채팅"
 "simplifiedAgents.description": "새 탐색 메뉴, 사이드바 및 채팅 레이아웃을 사용합니다. 끄면 기존 인터페이스로 돌아갑니다."
@@ -5224,6 +5233,7 @@
 "simplifiedAgents.title": "새로운 인터페이스"
 "skillDeepLink.destinationChanged": "설치 위치가 바뀌었습니다. 이 대화상자를 닫고 설치 링크를 다시 여세요."
 "skillDeepLink.installComplete": "“{0}” 설치됨"
+"skillDeepLink.installDescription": "이 스킬은 새 대화에서 사용할 수 있습니다. 신뢰할 수 있는 출처에서만 설치하세요."
 "skillDeepLink.installTitle": "“{0}”을(를) 설치할까요?"
 "skillDeepLink.installTo": "설치 위치"
 "skillDeepLink.installed": "설치됨"
@@ -5824,6 +5834,7 @@
 "updates.wait.continueInBackground": "백그라운드에서 계속"
 "updates.wait.forceAction": "진행 중인 작업 중지 후 지금 업데이트"
 "updates.wait.forceConfirmAction": "중지 후 지금 업데이트"
+"updates.wait.forceConfirmBody": "백엔드를 즉시 재시작하기 위해 실행 중인 작업 {0}개를 중단합니다."
 "updates.wait.forceConfirmTitle": "진행 중인 작업을 중지하고 지금 업데이트할까요?"
 "updates.wait.forcing": "진행 중인 작업 중지 중…"
 "updates.wait.keepWaiting": "계속 대기"
@@ -5833,6 +5844,7 @@
 "updates.wait.kindSubagent": "하위 에이전트"
 "updates.wait.kindWork": "진행 중인 작업"
 "updates.wait.openChat": "채팅 열기"
+"updates.wait.pillTooltip": "백엔드 업데이트가 작업 {0}개의 완료를 기다리고 있습니다 — 클릭하여 보기"
 "updates.wait.preflightBody": "진행 중인 작업은 중단하지 않습니다. 지금 업데이트를 시작해도 작업이 완료된 후 재시작합니다."
 "updates.wait.preflightErrorHeading": "진행 중인 작업을 확인하지 못했습니다"
 "updates.wait.preflightHeading": "작업 {0}개 실행 중"
