@@ -1,6 +1,6 @@
 # hermes-lang-ko
 
-> **Beemo95 fork — Hermes v1.0.0 base catalog translation finalized (unreleased, runtime not validated).** 5,995 of 6,102 base keys (98.2%) are covered: 3,763 migrated entries and 2,232 newly translated entries. The 107 remaining keys comprise 73 unchanged values, 7 array/object-returning entries and 27 entries requiring conditional logic. See [intentional fallbacks](TRANSLATION_FALLBACKS.md). Classic and redesign share the same language-pack layer; different wording cannot be supplied independently. Static checks and simulated interpolation were performed, but the official validator, actual app runtime and installation have not been tested. Use Option C to try this branch. Targets Hermes v1.0.0 or later.
+> **Beemo95 fork — Hermes v1.0.0 base catalog translation finalized (unreleased, runtime not validated).** 5,995 of 6,102 base keys (98.2%) are covered: 3,763 migrated entries and 2,232 newly translated entries. The 107 remaining keys comprise 71 unchanged values, 7 array/object-returning entries and 29 entries requiring conditional logic. See [intentional fallbacks](TRANSLATION_FALLBACKS.md). Classic and redesign share the same language-pack layer; different wording cannot be supplied independently. Static checks and simulated interpolation were performed, but the official validator, actual app runtime and installation have not been tested. Use Option C to try this branch. Targets Hermes v1.0.0 or later.
 
 **Korean language pack for Hermes Desktop.**
 
