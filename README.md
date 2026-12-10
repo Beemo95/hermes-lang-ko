@@ -87,7 +87,7 @@ Releases up to 0.1.1 were generated from the Korean Desktop locale in [NousResea
 
 ### Korean terminology (v1.0.0)
 
-Before adding translations, compare identical source strings and compound terms with the existing `locales/ko.desktop.yaml`. Use consistent wording for the same concept, while preserving identifiers, commands, variables and brand names. The canonical glossary is in [README.ko.md](README.ko.md#한국어-용어-기준-v100). For example, default profile is 기본 프로필, connector is 커넥터, provider is 제공업체, toolset is 도구 모음, and chat is 대화. Keep the actual profile ID `"default"`, authentication sessions, command syntax and product names distinct. Do not replace different senses of a word mechanically (e.g. Off as a state versus an action).
+Before adding translations, compare identical source strings and compound terms with the existing `locales/ko.desktop.yaml`. Use consistent wording for the same concept, while preserving identifiers, commands, variables and brand names. The canonical glossary is in [README.ko.md](README.ko.md#한국어-용어-기준-v100). For example, default profile is 기본 프로필, connector is 커넥터, provider is 제공업체, toolset is 도구 모음, and chat is 채팅 (conversation is 대화). Keep the actual profile ID `"default"`, authentication sessions, command syntax and product names distinct. Do not replace different senses of a word mechanically (e.g. Off as a state versus an action).
 
 ## License
 
