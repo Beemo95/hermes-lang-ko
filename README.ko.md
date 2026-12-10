@@ -111,6 +111,9 @@ hermes plugins validate .
 | Context / memory | 컨텍스트 / 메모리 |
 | Gateway / backend / endpoint | 게이트웨이 / 백엔드 / 엔드포인트 |
 | Scheduled job / cron job | 예약 작업 |
+| Missed runs (scheduled jobs) | 놓친 작업 |
+| Appearance | 화면 |
+| Most used (sort option) | 많이 사용한 순 |
 | Custom / preview | 사용자 지정 / 미리보기 |
 | Restart / startup setting | 재시작 / 자동 실행 |
 | Free tier | 무료 요금제 |
